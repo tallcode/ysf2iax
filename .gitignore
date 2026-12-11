@@ -1,0 +1,30 @@
+# Local settings and credentials
+/config*.toml
+!/config.example.toml
+*.local.toml
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+/secrets/
+
+# Python and native build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+/build/
+/dist/
+/deps/
+
+# Local diagnostics and OS metadata
+*.log
+*.pcap
+*.pcapng
+.DS_Store

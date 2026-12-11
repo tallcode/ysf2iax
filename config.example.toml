@@ -1,0 +1,25 @@
+[ysf]
+bind = "0.0.0.0"
+port = 42000
+bidirectional = true
+dg_id = 0
+rx_timeout_ms = 1500
+max_tx_seconds = 180
+ptt_lead_ms = 80
+ptt_tail_ms = 100
+
+[iax2]
+host = "hub.example.net"
+port = 4569
+node = "1999"
+username = "ysfbridge"
+callsign = "N0CALL"
+password_file = "iax.secret"
+# 或删掉 password_file 行，使用 password = "实际密码"
+
+[vocoder]
+# 可选，自定义 libmbe 的绝对路径或相对于本文件的路径
+# library = "deps/libmbe.so"     # Linux
+# library = "deps/libmbe.dylib"  # macOS 项目内构建时
+# encoder_library = "deps/mbelib-neo/lib/libmbe-neo.so"     # Linux
+# encoder_library = "deps/mbelib-neo/lib/libmbe-neo.dylib"  # macOS
